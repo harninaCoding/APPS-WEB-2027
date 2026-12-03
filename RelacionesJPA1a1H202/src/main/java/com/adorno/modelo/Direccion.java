@@ -6,6 +6,7 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.OneToOne;
 
 @Entity
 public class Direccion {
@@ -15,6 +16,9 @@ public class Direccion {
 	private String calle;
 	private int numero;
 
+//	@OneToOne(mappedBy = "direccion")
+//	@OneToOne()
+//	private Persona persona;
 	public Direccion() {
 		super();
 	}
